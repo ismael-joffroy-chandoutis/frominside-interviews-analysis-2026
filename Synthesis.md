@@ -86,6 +86,7 @@ The analyst Benedict Evans raises an objection of method in [a conversation with
 | **Amodei:** half of entry-level white-collar jobs gone and unemployment at 10 to 20%, within one to five years (May 2025) | Yes | Yes | **Yes**, by 2030 |
 | **Amodei:** risk of extinction "much lower" than 10% within ten years | Yes | Yes, but no figure given | **No**, for the same reason |
 | **Sam Altman** (OpenAI): "on the eve of the singularity" | No | No | **No** |
+| **[Paul Christiano](profiles/paul-christiano.md)** (OpenAI Foundation board): "high risk" of an AI takeover within three years | Yes | Partly: defined, but "high" has no number | **Hardly:** no takeover by late 2029 would not refute a risk |
 | **Yann LeCun:** present language models have three to five years left (January 2025) | Yes | Partly: "left" is not defined | Partly, 2028 to 2030 |
 | **LeCun:** no extinction risk; smarter machines will remain tools | No | No observation named | **No**, not by its success |
 | **Geoffrey Hinton:** major catastrophes in a few years unless regulation becomes stronger | Loose | No threshold | Hardly |
@@ -103,7 +104,9 @@ The weakness is shared. The most quoted claims, "about one half" as well as "no 
 | **What has been done** | Lin thinks Anthropic tries to pause when needed; [Jacob Coxon](profiles/jacob-coxon.md), who resigned, thinks that as a company it does not want to | Next model delayed by at least six weeks, a 14-day test of a waiting period. Rules, application and measurement by Anthropic | Two training pauses: two weeks in August, then 11 days ending on 1 October; no full self-improvement, by its own definition |
 | **What is missing** | A plan if coordination fails | A published threshold that would trigger a stop. In 2026 the company dropped its earlier commitment to pause, according to the research centre GovAI | A number, a test and a body to enforce the limit |
 
-**On words, the gap is small.** Both chief executives had called for a slower pace by mid-September, before the interviews came out. Both now also call for a limit on self-improvement. **On commitments, it is wide.** Neither company has published a numerical threshold that would oblige it to stop. The independent evaluator METR says that Anthropic removed most of the evidence it found most informative from its report. OpenAI's talks with other labs had produced no shared limit by 29 December.
+**On words, the gap is small.** Both chief executives had called for a slower pace by mid-September, before the interviews came out. Both now also call for a limit on self-improvement. **On commitments, it is wide.** Neither company has published a numerical threshold that would oblige it to stop. The independent evaluator METR says that Anthropic removed most of the evidence it found most informative from its report. OpenAI's talks with other labs had produced no shared limit by 29 December. In December, Anthropic also [blocked pre-training research](profiles/dario-amodei.md#12-contradictions) on its newest public Opus model, while its internal models keep that ability: a safety measure, by its account, that also protects its lead.
+
+**Inside OpenAI's governance, the tone differs.** [Paul Christiano](profiles/paul-christiano.md), who sits on the committee overseeing its safety, said in a public lecture in November that the risk of an AI takeover within three years is high. On CNN he said he spoke as a researcher and citizen.
 
 Both executives have large interests in the outcome. The employees are paid by these companies too, and some hold shares.
 

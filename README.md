@@ -50,6 +50,7 @@ Each page gives the thesis, the figures with their exact event, the arguments, t
 | [Jacob Coxon](profiles/jacob-coxon.md) | What did the man whose resignation helped prompt the series see for himself? |
 | [Dario Amodei](profiles/dario-amodei.md) | What does Anthropic's chief executive answer, and what has the company done? |
 | [Sam Altman](profiles/sam-altman.md) | What limit does OpenAI's chief executive propose, and who would enforce it? |
+| [Paul Christiano](profiles/paul-christiano.md) | What does a member of OpenAI's safety committee say in public? |
 | [The Hugging Face incident](profiles/hugging-face-incident.md) | What happened, and how is it told? |
 | [Yann LeCun](profiles/yann-lecun.md) | The scientific objection, and his accusations against Anthropic, checked |
 | [Blast and Data for Good](profiles/blast-data-for-good.md) | What does the series leave out? |
@@ -58,7 +59,7 @@ Each page gives the thesis, the figures with their exact event, the arguments, t
 
 ## Method and limits
 
-- **Quotations.** Quotations from the videos give their minute. The thirteen interviews were transcribed twice, by separate systems, and the quotations were compared with both. Some other videos have a single automatic transcription, and their pages say so.
+- **Quotations.** Quotations from the videos give their minute, except those from CNN. The thirteen interviews were transcribed twice, by separate systems, and the quotations were compared with both. Some other videos have a single automatic transcription, and their pages say so. Three added on 29 December (Christiano on CNN, Gates in The Economist, Amodei in TIME) rest on published transcripts that were not checked against the video.
 - **Types of statement.** Verified fact, company statement, forecast and opinion are kept apart. Pages cited were opened on 29 December 2026; those that could not be opened are named.
 - **Voice and image.** The measurements describe speech rate, pauses and pitch in short excerpts. They support no conclusion about sincerity, emotion or health. The published videos are edited, which affects pauses.
 - **People.** Only public and professional life is covered.

@@ -38,6 +38,21 @@ Pour Gates, l'IA est “by far the most dangerous technology ever invented” ([
 
 “My big concern is this 20-year transition period” ([41:57](https://youtu.be/A0kTUP7fWtk?t=2517)), sa grande inquiétude, avec des gagnants et des perdants. Vingt ans est un “reasonably safe number” ([42:10](https://youtu.be/A0kTUP7fWtk?t=2530)), un chiffre raisonnablement sûr, mais “I could be wrong about that number” ([42:48](https://youtu.be/A0kTUP7fWtk?t=2568)), je peux me tromper. Aucun calcul. En août, il parlait des [dix à vingt prochaines années](https://www.technologyreview.com/2026/08/26/1142946/bill-gates-ai-danger-threshold/).
 
+### Sept semaines plus tard, dans The Economist
+
+Ajouté le 29 décembre 2026. Gates a parlé à Zanny Minton Beddoes pour [The Economist](https://youtu.be/AMhMZsPBm-g), en ligne le 10 décembre 2026, environ 1 h 08. Citations et minutes viennent d'[une transcription tierce](https://singjupost.com/bill-gates-interview-the-ai-risks-no-government-is-ready-for-transcript) et n'ont pas été comparées à la vidéo.
+
+| Sujet | Ce qui est nouveau depuis octobre |
+|---|---|
+| **Rythme** | Il va plus loin : “If I was in charge, I would definitely slow things down” (si je décidais, je ralentirais, c'est certain), peut-être un temps “down to zero” (jusqu'à zéro) (38:31). Une pause des seules entreprises reste inutile pour lui. Du délai d'Anthropic, la transcription lui fait dire “16 weeks is zero time” (16 semaines, ce n'est rien) (56:59) ; le délai était de six semaines |
+| **Emploi** | L'intervieweuse rappelle son calendrier : les emplois de bureau, énorme problème d'ici deux ans, les emplois manuels d'ici quatre. Il dit “I guarantee I'm right” (je garantis que j'ai raison), admet que les chiffres de l'emploi ne le montrent pas, puis accepte quatre et six ans s'il se trompe d'un facteur deux (17:31). La garantie semble porter sur la tendance, pas sur la date |
+| **Contrôle** | Toujours “not an imminent thing” (rien d'imminent). Mais la société dépendra tant de l'IA pour se défendre qu'un bouton d'arrêt est “a laughable solution” (une solution risible) (31:44) |
+| **Chine** | Bloquer les modèles chinois ouverts aux États-Unis : “not going to help” (cela n'aidera pas), car on peut attaquer de partout (14:46). Sans coopération, il ne reste que la défense |
+| **Pouvoir de l'État** | Une reprise en main sévère est probable d'ici six ans, sauf bonne réponse sur l'emploi (40:14) |
+| **Bilan** | Sans travail commun de Washington, de Pékin et d'autres, il attend de l'IA “a net negative” (un bilan négatif) sur les cinq prochaines années. Ferait-il tout disparaître ? Ce serait “a dilemma” (un dilemme) (62:58) |
+
+**Sur Anthropic.** Il énonce un désaccord avec Dario Amodei : donner un statut moral à l'IA est “a huge mistake” (une énorme erreur) (33:34). Il conteste l'expression “conscientious objector” (objecteur de conscience), qui figure bien dans la [constitution d'Anthropic](https://www.anthropic.com/constitution). Il juge aussi Amodei “very sincere” (très sincère) et dit qu'à sa place il ne ferait pas grand-chose autrement (54:32). Il dit avoir rencontré les fondateurs d'Anthropic au sujet de leur philanthropie et être “very impressed” (très impressionné) (56:59). La transcription ne contient aucune mention du partenariat de 200 millions de dollars entre sa fondation et Anthropic, cité plus bas.
+
 ### Faits vérifiés
 
 | Affirmation | Contrôle |

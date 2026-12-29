@@ -50,6 +50,7 @@ Chaque page donne la thèse, les chiffres avec leur événement exact, les argum
 | [Jacob Coxon](profiles/fr/jacob-coxon.md) | Qu'a vu lui-même celui dont la démission a contribué à faire naître la série ? |
 | [Dario Amodei](profiles/fr/dario-amodei.md) | Que répond le directeur général d'Anthropic, et qu'a fait l'entreprise ? |
 | [Sam Altman](profiles/fr/sam-altman.md) | Quelle limite propose le directeur général d'OpenAI, et qui la ferait respecter ? |
+| [Paul Christiano](profiles/fr/paul-christiano.md) | Que dit en public un membre du comité de sûreté d'OpenAI ? |
 | [L'incident Hugging Face](profiles/fr/hugging-face-incident.md) | Que s'est-il passé, et comment le raconte-t-on ? |
 | [Yann LeCun](profiles/fr/yann-lecun.md) | L'objection scientifique, et ses accusations contre Anthropic, vérifiées |
 | [Blast et Data for Good](profiles/fr/blast-data-for-good.md) | Que laisse de côté la série ? |
@@ -58,7 +59,7 @@ Chaque page donne la thèse, les chiffres avec leur événement exact, les argum
 
 ## Méthode et limites
 
-- **Citations.** Les citations tirées des vidéos donnent leur minute. Les treize entretiens ont été transcrits deux fois, par des systèmes distincts, et les citations comparées aux deux. Certaines autres vidéos n'ont qu'une transcription automatique, et leurs pages le disent.
+- **Citations.** Les citations tirées des vidéos donnent leur minute, sauf celles de CNN. Les treize entretiens ont été transcrits deux fois, par des systèmes distincts, et les citations comparées aux deux. Certaines autres vidéos n'ont qu'une transcription automatique, et leurs pages le disent. Trois, ajoutées le 29 décembre (Christiano sur CNN, Gates dans The Economist, Amodei dans TIME), reposent sur des transcriptions publiées, non comparées à la vidéo.
 - **Types d'énoncés.** Fait vérifié, déclaration d'entreprise, prévision et opinion sont séparés. Les pages citées ont été ouvertes le 29 décembre 2026 ; celles qui n'ont pas pu l'être sont nommées.
 - **Voix et image.** Les mesures décrivent le débit, les pauses et la hauteur de la voix dans de courts extraits. Elles ne permettent aucune conclusion sur la sincérité, l'émotion ou la santé. Les vidéos publiées sont montées, ce qui change les pauses.
 - **Personnes.** Seule la vie publique et professionnelle est traitée.

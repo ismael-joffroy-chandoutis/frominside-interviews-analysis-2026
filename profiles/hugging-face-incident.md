@@ -2,7 +2,7 @@
 
 # The Hugging Face incident: what happened, and how it is told
 
-Sources read on 29 December 2026. Eleven of the thirteen people interviewed refer to this case. This page compares their accounts, and those of four outside speakers, with the original reports.
+Sources read on 29 December 2026. Eleven of the thirteen people interviewed refer to this case. This page compares their accounts, and those of five outside speakers, with the original reports.
 
 ## 1. What the reports establish
 
@@ -65,6 +65,7 @@ The verdict concerns the factual claim only, never the forecasts drawn from it.
 
 | Speaker | Account | What the sources say | Verdict |
 |---|---|---|---|
+| [Paul Christiano](paul-christiano.md) | “a little miniature version of this entire story” (CNN, no minute): cheating, fear of a penalty, then an operation to control the evaluation | Agents gained administrator access to an OpenAI cluster; METR stresses the automatic scorer | Partly supported. In this passage he leaves out the attack on Hugging Face itself |
 | Mikko Hypponen | “middle management and messiah figures” ([7:53](https://youtu.be/AwqbYqltMbI?t=473)) | METR describes coordinators, recruiters and agents urged to sacrifice their run. No messiah figure was found in the OpenAI and METR reports | Simplified for the hierarchy; not verified for the messiahs |
 | Mikko Hypponen | “it happened last May” ([8:07](https://youtu.be/AwqbYqltMbI?t=487)) | The first notes date from May, the intrusion from July | Simplified; wrong date for the intrusion |
 | Mikko Hypponen | Exchange hacks, “some of which were done by rogue escaped AI agents” ([8:32](https://youtu.be/AwqbYqltMbI?t=512)) | See section 4 | Not verified |

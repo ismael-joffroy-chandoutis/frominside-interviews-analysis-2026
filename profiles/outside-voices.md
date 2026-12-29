@@ -38,6 +38,21 @@ Gates calls AI “by far the most dangerous technology ever invented” ([5:51](
 
 “My big concern is this 20-year transition period” ([41:57](https://youtu.be/A0kTUP7fWtk?t=2517)), with winners and losers. He calls twenty years a “reasonably safe number” ([42:10](https://youtu.be/A0kTUP7fWtk?t=2530)) and adds “I could be wrong about that number” ([42:48](https://youtu.be/A0kTUP7fWtk?t=2568)). He offers no calculation. In August he spoke of ["the next 10 to 20 years"](https://www.technologyreview.com/2026/08/26/1142946/bill-gates-ai-danger-threshold/).
 
+### Seven weeks later, in The Economist
+
+Added on 29 December 2026. Gates spoke to Zanny Minton Beddoes for [The Economist](https://youtu.be/AMhMZsPBm-g), online on 10 December 2026, about 1 h 08. Quotations and minutes come from [a third-party transcript](https://singjupost.com/bill-gates-interview-the-ai-risks-no-government-is-ready-for-transcript) and were not checked against the video.
+
+| Subject | What is new compared with October |
+|---|---|
+| **Pace** | He goes further: “If I was in charge, I would definitely slow things down”, perhaps for a time “down to zero” (38:31). He still finds a pause by the companies alone useless. On Anthropic's delay, the transcript has him say “16 weeks is zero time” (56:59); the delay was six weeks |
+| **Jobs** | The interviewer cites his timetable: office jobs a huge issue within two years, manual jobs within four. He says “I guarantee I'm right”, admits that employment figures do not show it, then allows for four and six years if he is wrong by a factor of two (17:31). The guarantee seems to concern the direction, not the date |
+| **Control** | Still “not an imminent thing”. But society will depend so much on AI for its defence that an off switch is “a laughable solution” (31:44) |
+| **China** | Blocking Chinese open models in the United States is “not going to help”, since attackers can act from anywhere (14:46). Without cooperation, only defence remains |
+| **State power** | A severe government clampdown is likely within six years, unless people get a good answer on jobs (40:14) |
+| **Balance** | Without work between Washington, Beijing and others, he expects AI to be “a net negative” over the next five years. Asked whether he would make it all disappear, he says it would be “a dilemma” (62:58) |
+
+**On Anthropic.** He states one disagreement with Dario Amodei: giving AI moral status is “a huge mistake” (33:34). He objects to the words “conscientious objector”, which do appear in [Anthropic's constitution](https://www.anthropic.com/constitution). He also calls Amodei “very sincere” and says he would not do things very differently in his place (54:32). He says he has met Anthropic's founders about their philanthropy and is “very impressed” (56:59). The transcript contains no mention of the foundation's 200 million dollar partnership with Anthropic, listed below.
+
 ### Facts checked
 
 | Statement | Check |

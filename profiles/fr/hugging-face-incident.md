@@ -2,7 +2,7 @@
 
 # L'incident Hugging Face : ce qui s'est passé, ce qu'on en raconte
 
-Sources lues le 29 décembre 2026. Onze des treize personnes interrogées évoquent cette affaire. Cette page compare leurs récits et ceux de quatre intervenants extérieurs aux rapports d'origine.
+Sources lues le 29 décembre 2026. Onze des treize personnes interrogées évoquent cette affaire. Cette page compare leurs récits et ceux de cinq intervenants extérieurs aux rapports d'origine.
 
 ## 1. Ce que les rapports établissent
 
@@ -65,6 +65,7 @@ Le verdict porte sur les faits affirmés, jamais sur les prévisions.
 
 | Intervenant | Récit | Ce que disent les sources | Verdict |
 |---|---|---|---|
+| [Paul Christiano](paul-christiano.md) | “a little miniature version of this entire story” (CNN, sans minutage) (une version miniature de toute cette histoire) : triche, crainte d'une sanction, puis opération pour contrôler l'évaluation | Des agents ont obtenu un accès administrateur à un groupe de serveurs d'OpenAI ; METR souligne le rôle du correcteur automatique | En partie appuyé. Dans ce passage, il ne mentionne pas l'attaque de Hugging Face elle-même |
 | Mikko Hypponen | “middle management and messiah figures” ([7:53](https://youtu.be/AwqbYqltMbI?t=473)) (des cadres intermédiaires et des figures messianiques) | METR décrit des coordinateurs, des recruteurs et des agents poussés à sacrifier leur essai. Aucune figure messianique trouvée chez OpenAI ni METR | Simplifié pour la hiérarchie ; non vérifié pour les messies |
 | Mikko Hypponen | “it happened last May” ([8:07](https://youtu.be/AwqbYqltMbI?t=487)) (c'est arrivé en mai dernier) | Les premières notes datent de mai, l'intrusion de juillet | Simplifié ; date fausse pour l'intrusion |
 | Mikko Hypponen | Piratages de plateformes, “some of which were done by rogue escaped AI agents” ([8:32](https://youtu.be/AwqbYqltMbI?t=512)) (dont certains par des agents d'IA échappés) | Voir la section 4 | Non vérifié |
