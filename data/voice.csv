@@ -1,0 +1,40 @@
+person,video_id,excerpt,start_s,words_per_min,pauses_over_0_4s,pause_total_s,longest_pause_s,um_uh_transcribed,f0_median_hz,f0_p10_hz,f0_p90_hz
+Tao Lin,OPZCQk8jF-I,opening,42,134,1,0.6,0.56,5,129,112,160
+Tao Lin,OPZCQk8jF-I,middle,2208,121,7,5.9,1.6,0,139,122,165
+Tao Lin,OPZCQk8jF-I,hard question,3350,149,3,2.0,0.8,0,136,120,170
+Geoffrey Irving,nYiD6r4RvV8,opening,45,176,2,1.0,0.56,4,147,115,197
+Geoffrey Irving,nYiD6r4RvV8,middle,1143,178,3,2.8,1.44,3,143,100,203
+Geoffrey Irving,nYiD6r4RvV8,hard question,2176,184,6,3.9,1.28,4,136,101,189
+Neel Nanda,J38ot52b2-E,opening,43,180,2,1.1,0.72,0,164,122,257
+Neel Nanda,J38ot52b2-E,middle,1344,151,3,2.1,1.12,4,176,122,280
+Neel Nanda,J38ot52b2-E,hard question,1901,170,5,3.5,1.36,1,156,120,255
+Rosie Campbell,WKO97T1ELVY,opening,25,161,0,0,0,0,199,165,245
+Rosie Campbell,WKO97T1ELVY,middle,506,183,0,0,0,0,197,175,253
+Rosie Campbell,WKO97T1ELVY,hard question,397,176,3,3.7,1.6,2,201,178,251
+Daniel Kokotajlo,4dbeEN12S-U,opening,28,131,2,2.7,1.76,0,116,99,152
+Daniel Kokotajlo,4dbeEN12S-U,middle,284,191,3,2.0,0.96,2,109,97,146
+Daniel Kokotajlo,4dbeEN12S-U,hard question,183,176,3,2.1,0.96,6,113,99,144
+Alex Turner,pokJbP5_55U,opening,37,164,1,0.4,0.4,5,101,86,120
+Alex Turner,pokJbP5_55U,middle,528,165,1,0.6,0.56,3,109,91,140
+Alex Turner,pokJbP5_55U,hard question,611,181,4,2.2,0.72,6,105,88,133
+Mary Phuong,32wdCuXeqvI,opening,25,141,8,4.9,1.12,0,172,149,217
+Mary Phuong,32wdCuXeqvI,middle,553,136,9,8.9,2.64,0,168,146,229
+Mary Phuong,32wdCuXeqvI,hard question,857,173,3,3.4,1.44,3,175,140,221
+Juan Felipe Cerón Uribe,-K4tpDB7jxg,opening,99,150,4,3.4,0.96,3,113,101,144
+Juan Felipe Cerón Uribe,-K4tpDB7jxg,middle,1174,130,11,9.0,1.92,6,117,103,148
+Juan Felipe Cerón Uribe,-K4tpDB7jxg,hard question,1030,148,9,8.0,1.6,11,113,101,138
+Vishal Maini,1S_Ay87dEy0,opening,254,161,4,2.6,0.88,0,139,123,165
+Vishal Maini,1S_Ay87dEy0,middle,1008,141,5,7.8,4.56,0,141,128,163
+Vishal Maini,1S_Ay87dEy0,hard question,1673,169,4,3.7,1.52,3,148,129,177
+Jeffrey Ladish,HmocBOMAkVw,opening,50,141,7,5.3,1.28,4,119,101,163
+Jeffrey Ladish,HmocBOMAkVw,middle,467,177,3,1.8,0.64,0,118,98,166
+Jeffrey Ladish,HmocBOMAkVw,hard question,1182,158,4,2.1,0.64,0,123,102,174
+Andreas Kirsch,tF-WiZiiH4g,opening,60,130,9,6.6,1.44,9,106,99,120
+Andreas Kirsch,tF-WiZiiH4g,middle,840,154,4,4.5,2.16,4,110,103,126
+Andreas Kirsch,tF-WiZiiH4g,hard question,1577,139,7,5.8,1.28,8,115,106,140
+Victoria Krakovna,7_eu2Qbv6bs,opening,204,144,9,7.5,1.84,6,152,133,196
+Victoria Krakovna,7_eu2Qbv6bs,middle,595,203,5,3.9,1.52,7,145,130,182
+Victoria Krakovna,7_eu2Qbv6bs,hard question,1239,189,9,6.2,1.76,5,155,130,215
+Jeremy Schlatter,LT7UO76z_mE,opening,54,132,8,4.5,0.96,1,93,83,119
+Jeremy Schlatter,LT7UO76z_mE,middle,151,141,7,5.0,1.84,0,96,85,123
+Jeremy Schlatter,LT7UO76z_mE,hard question,316,134,6,4.6,1.84,0,97,82,136

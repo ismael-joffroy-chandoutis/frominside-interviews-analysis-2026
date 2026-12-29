@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><rect width="1280" height="320" fill="#0B0B0C"/><line x1="80" x2="1180" y1="170" y2="170" stroke="#3A3A3C" stroke-width="2"/>
+<line x1="80" x2="80" y1="164" y2="176" stroke="#8F8B84"/><text x="88" y="193" font-size="15" fill="#8F8B84">juillet</text>
+<line x1="303" x2="303" y1="164" y2="176" stroke="#8F8B84"/><text x="311" y="193" font-size="15" fill="#8F8B84">août</text>
+<line x1="526" x2="526" y1="164" y2="176" stroke="#8F8B84"/><text x="534" y="193" font-size="15" fill="#8F8B84">septembre</text>
+<line x1="741" x2="741" y1="164" y2="176" stroke="#8F8B84"/><text x="749" y="193" font-size="15" fill="#8F8B84">octobre</text>
+<line x1="964" x2="964" y1="164" y2="176" stroke="#8F8B84"/><text x="972" y="193" font-size="15" fill="#8F8B84">novembre</text>
+<line x1="619" x2="727" y1="170" y2="170" stroke="#ff8a4c" stroke-width="7"/>
+<line x1="274" x2="274" y1="118" y2="162" stroke="#3A3A3C"/>
+<circle cx="274" cy="170" r="7" fill="#ff8a4c" stroke="#0B0B0C" stroke-width="2"/><text x="274" y="58" font-size="16" fill="#8F8B84" text-anchor="middle">28 juillet</text>
+<text x="274" y="84" font-size="20" fill="#EDEAE3" text-anchor="middle">Déclaration</text>
+<text x="274" y="107" font-size="20" fill="#EDEAE3" text-anchor="middle">Pacing the Frontier</text>
+<line x1="576" x2="576" y1="118" y2="162" stroke="#3A3A3C"/>
+<circle cx="576" cy="170" r="7" fill="#ff8a4c" stroke="#0B0B0C" stroke-width="2"/><text x="576" y="58" font-size="16" fill="#8F8B84" text-anchor="middle">8 septembre</text>
+<text x="576" y="84" font-size="20" fill="#EDEAE3" text-anchor="middle">Coxon démissionne,</text>
+<text x="576" y="107" font-size="20" fill="#EDEAE3" text-anchor="middle">Hubinger l’appuie</text>
+<line x1="727" x2="727" y1="178" y2="222" stroke="#3A3A3C"/>
+<circle cx="727" cy="170" r="7" fill="#ff8a4c" stroke="#0B0B0C" stroke-width="2"/><text x="727" y="244" font-size="16" fill="#8F8B84" text-anchor="middle">29 septembre</text>
+<text x="727" y="270" font-size="20" fill="#EDEAE3" text-anchor="middle">12 entretiens</text>
+<text x="727" y="293" font-size="20" fill="#EDEAE3" text-anchor="middle">en ligne</text>
+<line x1="1065" x2="1065" y1="118" y2="162" stroke="#3A3A3C"/>
+<circle cx="1065" cy="170" r="7" fill="#ff8a4c" stroke="#0B0B0C" stroke-width="2"/><text x="1065" y="58" font-size="16" fill="#8F8B84" text-anchor="middle">15 novembre</text>
+<text x="1065" y="84" font-size="20" fill="#EDEAE3" text-anchor="middle">Tao Lin</text>
+<text x="1065" y="107" font-size="20" fill="#EDEAE3" text-anchor="middle">ajouté</text>
+<text x="832" y="244" font-size="16" fill="#ff8a4c">15 jours entre l’idée et le lancement (FAQ)</text></svg>

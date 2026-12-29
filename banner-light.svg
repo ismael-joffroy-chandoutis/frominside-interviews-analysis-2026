@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="From Inside, read closely. Thirteen interviews, thirteen people, independent analysis, 2026.">
+<rect width="1280" height="400" fill="#F2EFE9"/>
+<rect x="80" y="96" width="44" height="4" fill="#FF4400"/>
+<text x="80" y="196" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="300" font-size="60" fill="#141414">From Inside, read closely</text>
+<text x="80" y="246" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="300" font-size="21" fill="#6E6A62">Thirteen filmed interviews with people from AI labs. What they say, on what evidence.</text>
+<line x1="80" y1="310" x2="1200" y2="310" stroke="#C9C4BA" stroke-width="1"/>
+<text x="80" y="346" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="300" font-size="21" fill="#6E6A62">Independent analysis, not affiliated with Palisade Research</text>
+<text x="1200" y="346" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="300" font-size="21" fill="#6E6A62">2026</text>
+</svg>
